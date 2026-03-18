@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kotka Weather Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="A premium weather dashboard for Kotka, Finland.">
+</head>
+<body>
+    <div class="background-container"></div>
+    <main class="app-container">
+        <header class="header animate-fade-in">
+            <h1>Dhaka <span class="accent-text">Bangladesh</span></h1>
+            <p id="current-date" class="subtitle">Checking weather...</p>
+        </header>
+
+        <section class="weather-card animate-slide-up" id="main-content">
+            <div class="weather-main">
+                <div class="weather-icon-container">
+                    <div id="weather-icon" class="weather-icon"></div>
+                </div>
+                <div class="temp-container">
+                    <span id="temperature" class="temperature">--</span>
+                    <span class="unit-symbol">°C</span>
+                </div>
+                <h2 id="weather-description" class="weather-desc">Loading...</h2>
+            </div>
+            
+            <div class="weather-info-grid">
+                <div class="info-item">
+                    <span class="label">Wind Speed</span>
+                    <span id="wind-speed" class="value">-- km/h</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Humidity</span>
+                    <span id="humidity" class="value">-- %</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Apparent Temp</span>
+                    <span id="apparent-temp" class="value">--°C</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer animate-fade-in">
+            <button id="refresh-btn" class="refresh-button">Refresh Data</button>
+            <p class="source-text">Data powered by Open-Meteo</p>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
